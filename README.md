@@ -1,7 +1,7 @@
 
 # Nobdouble client
 
-Nobdouble is a sandbox game
+Nobdouble is a sandbox game. Friend, take this sulfo-ignis-basalt crystal!
 
 ## screenshots 
 <img width="1372" height="675" alt="Screenshot 2026-12-031" src="https://github.com/user-attachments/assets/36846a97-d77b-4a04-ab93-e07488d6ecfe" />
