@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nobdouble dev-20261203c • Polyblocks, Crops, Workstations, Inventions & Weather</title>
+  <link rel="stylesheet" href="./css/style.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://unpkg.com/three@0.160.0/build/three.module.js"
+      }
+    }
+  </script>
+</head>
+<body>
+  <canvas id="game-canvas"></canvas>
+  <div id="underwater-tint" class="hidden"></div>
+
+  <!-- Retro Alpha HUD -->
+  <div id="hud" class="hidden">
+    <div id="version-tag">Nobdouble dev-20261203c • 7× Horizon • Living Biosphere</div>
+    <div id="causal-clock">Causal Time τ: 0 (Sun Rising)</div>
+    <div id="weather-tag">Weather: Clear Breeze • Sound: ON [M]</div>
+    <div id="reaction-feed"></div>
+    <div id="net-status" class="offline">Offline Singleplayer</div>
+    <div id="debug-overlay" class="hidden"></div>
+    <div id="crosshair">+</div>
+    <div id="block-inspector"></div>
+    <div id="hotbar"></div>
+  </div>
+
+  <!-- Creative Inventory, Astral Forge & Generative Chemistry Codex Modal -->
+  <div id="inventory-overlay" class="hidden">
+    <div class="inv-window">
+      <div class="inv-header">
+        <div>
+          <h2>Creative Codex & Astral Forge of Uncreated Things</h2>
+          <p class="inv-sub">Equip into Hotbar Slot #<span id="inv-active-slot">1</span> • Mix & customize ingredients in the <b>Astral Forge [G]</b> to craft uncreated things</p>
+        </div>
+        <button id="close-inv-btn" class="mc-small-btn">Resume [C / G / ESC]</button>
+      </div>
+
+      <div class="inv-toolbar">
+        <div class="inv-tabs">
+          <button class="inv-tab active" data-cat="all">All Matter</button>
+          <button class="inv-tab" data-cat="items">Tools, Seeds & Items</button>
+          <button class="inv-tab" data-cat="forge">⚒️ Astral Forge</button>
+          <button class="inv-tab" data-cat="discovered">Uncreated (Discovered)</button>
+          <button class="inv-tab" data-cat="ores">Ores & Minerals</button>
+          <button class="inv-tab" data-cat="flora">Flora & Plants</button>
+          <button class="inv-tab" data-cat="compounds">Compounds</button>
+          <button class="inv-tab" data-cat="emitters">Push / Pull / Forge</button>
+          <button class="inv-tab" data-cat="terrain">Terrain</button>
+          <button class="inv-tab" data-cat="recipes">Reactions</button>
+        </div>
+        <input id="inv-search" type="text" placeholder="Filter matter, plants, recipes..." />
+      </div>
+
+      <div class="inv-body">
+        <div id="inv-grid" class="inv-grid"></div>
+        <div id="inv-recipes" class="inv-recipes hidden"></div>
+
+        <!-- Astral Forge Panel (Right / Main Workshop) -->
+        <div id="inv-forge" class="inv-forge hidden">
+          <div class="forge-top">
+            <div class="forge-slots-wrap">
+              <div class="forge-label">Crucible Ingredients (click matter on left to add, click slot to remove)</div>
+              <div id="forge-slots" class="forge-slots"></div>
+            </div>
+            <div class="forge-preview-box">
+              <canvas id="forge-preview-canvas" width="16" height="16"></canvas>
+              <span class="forge-preview-cap">Live Texture</span>
+            </div>
+          </div>
+
+          <div class="forge-controls">
+            <div class="forge-row">
+              <label>Creation Name</label>
+              <div class="forge-inline">
+                <input id="forge-name" type="text" maxlength="42" placeholder="Name your uncreated creation..." />
+                <button id="forge-inspire-btn" class="mc-small-btn" type="button">ðŸŽ² Inspire</button>
+              </div>
+            </div>
+
+            <div class="forge-row-2">
+              <div class="forge-row">
+                <label>Matter Form</label>
+                <select id="forge-form">
+                  <option value="solid">Solid Relic / Alloy</option>
+                  <option value="luminous">Luminous (Glows in Dark)</option>
+                  <option value="glass">Translucent Crystal / Glass</option>
+                  <option value="flora">Botanical Hybrid (Flora)</option>
+                  <option value="emitter">Kinetic Push / Pull Emitter</option>
+                </select>
+              </div>
+              <div class="forge-row">
+                <label>Texture Pattern</label>
+                <select id="forge-pattern">
+                  <option value="crystal">Crystal Facets</option>
+                  <option value="runic">Runic Lattice</option>
+                  <option value="swirl">Astral Swirl</option>
+                  <option value="frame">Relic Frame</option>
+                  <option value="ingot_block">Forged Ingot</option>
+                  <option value="ore">Mineral Vein</option>
+                  <option value="bricks">Masonry Bricks</option>
+                  <option value="cross">Energy Cross</option>
+                  <option value="glass">Vitrified Glass</option>
+                  <option value="plant_flower">Exotic Blossom</option>
+                  <option value="plant_fern">Luminous Fern</option>
+                  <option value="plant_berry">Starberry Shrub</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="forge-row-3">
+              <div class="forge-row">
+                <label>Base Tint</label>
+                <input id="forge-base-color" type="color" value="#788cd2" />
+              </div>
+              <div class="forge-row">
+                <label>Accent Glow</label>
+                <input id="forge-accent-color" type="color" value="#dcf0ff" />
+              </div>
+              <div class="forge-row">
+                <label>Polarity (<span id="forge-polarity-val">0</span>)</label>
+                <input id="forge-polarity" type="range" min="-2" max="2" step="1" value="0" />
+              </div>
+            </div>
+          </div>
+
+          <div class="forge-footer">
+            <div id="forge-stats" class="forge-stats">Add 1–4 ingredients to blend traits, or customize freely!</div>
+            <div class="forge-actions">
+              <button id="forge-clear-btn" class="mc-small-btn" type="button">Clear</button>
+              <button id="forge-craft-btn" class="mc-btn forge-go-btn" type="button">⚒️ Forge Uncreated Thing</button>
+            </div>
+          </div>
+        </div>
+
+        <div id="inv-details" class="inv-details">
+          <h3>Matter & Species Inspector</h3>
+          <p class="muted">Hover or click any block, ore, plant, or newly synthesized compound to inspect its traits and reactions.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Chat / Slash Commands -->
+  <div id="chat-overlay" class="hidden">
+    <div id="chat-log"></div>
+    <div class="chat-input-row">
+      <span class="chat-prompt">/</span>
+      <input id="chat-input" type="text" maxlength="240" spellcheck="false" />
+    </div>
+  </div>
+
+  <!-- Workstation / Crafting -->
+  <div id="station-overlay" class="hidden">
+    <div class="station-window">
+      <div class="inv-header">
+        <div>
+          <h2 id="station-title">Workstation</h2>
+          <p class="inv-sub" id="station-subtitle"></p>
+        </div>
+        <button id="station-close" class="mc-small-btn">Close [ESC]</button>
+      </div>
+      <div id="station-body" class="station-body"></div>
+    </div>
+  </div>
+
+  <!-- Main Menu -->
+  <div id="menu-overlay">
+    <div class="menu-box">
+      <h1 class="logo">NOBDOUBLE</h1>
+      <p class="subtitle">dev-20261203c • Polyblocks • Crops • Workstations • Inventions • Living Weather</p>
+
+      <div id="menu-title-view">
+        <button id="btn-singleplayer" class="mc-btn">Singleplayer</button>
+        <button id="btn-multiplayer" class="mc-btn">Multiplayer</button>
+        <button id="btn-settings" class="mc-btn">Settings</button>
+        <p class="menu-foot">A toroidal world of matter, weather, and endless invention.</p>
+      </div>
+
+      <div id="menu-multi-view" class="hidden">
+        <label class="menu-label">Server WebSocket URL</label>
+        <input id="server-address" type="text" value="ws://127.0.0.1:8080" spellcheck="false" />
+        <p id="menu-error" class="menu-error"></p>
+        <button id="btn-connect" class="mc-btn">Connect & Enter</button>
+        <button id="btn-multi-back" class="mc-small-btn">Back</button>
+      </div>
+
+      <div id="menu-settings-view" class="hidden menu-settings">
+        <h2>Settings</h2>
+        <label>Field of View <span id="set-fov-val">75</span>
+          <input id="set-fov" type="range" min="55" max="110" step="1" />
+        </label>
+        <label>Mouse Sensitivity <span id="set-sensitivity-val">1</span>
+          <input id="set-sensitivity" type="range" min="0.2" max="3" step="0.1" />
+        </label>
+        <label>Render Scale <span id="set-render-val">2</span>
+          <input id="set-render" type="range" min="1" max="2" step="0.5" />
+        </label>
+        <label>Volume <span id="set-volume-val">0.7</span>
+          <input id="set-volume" type="range" min="0" max="1" step="0.05" />
+        </label>
+        <label class="check-row"><input id="set-weather" type="checkbox" /> Automatic weather cycling</label>
+        <label class="check-row"><input id="set-smooth" type="checkbox" /> Dynamic lighting</label>
+        <button id="btn-settings-back" class="mc-small-btn">Back</button>
+      </div>
+
+      <div id="menu-pause-view" class="hidden">
+        <button id="btn-resume" class="mc-btn">Resume</button>
+        <button id="btn-pause-settings" class="mc-btn">Settings</button>
+        <button id="btn-quit" class="mc-btn">Save & Quit to Title</button>
+      </div>
+
+      <div class="controls-help">
+        <span><b>WASD</b> Move</span>
+        <span><b>Space</b> Jump / Swim</span>
+        <span><b>C / I</b> Inventory</span>
+        <span><b>G</b> Astral Forge</span>
+        <span><b>F</b> Workstation / Talk</span>
+        <span><b>RMB</b> Use tool / plant / place</span>
+        <span><b>B</b> Chisel sub-mode</span>
+        <span><b>/</b> Commands</span>
+        <span><b>V</b> Weather</span>
+        <span><b>F3</b> Debug</span>
+        <span><b>ESC</b> Pause</span>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>

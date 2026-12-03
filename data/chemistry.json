@@ -1,0 +1,2400 @@
+{
+  "version": "dev-20261203a",
+  "description": "Data-driven blocks, flora, ores, minerals, reactions, and generative synthesis rules for Nobdouble.",
+  "generative_synthesis": {
+    "enabled": true,
+    "prefixes": {
+      "mineral": [
+        "Litho",
+        "Geo",
+        "Strata",
+        "Petro"
+      ],
+      "metal": [
+        "Ferro",
+        "Cupro",
+        "Metall",
+        "Aureo"
+      ],
+      "crystal": [
+        "Crystallo",
+        "Vitri",
+        "Quartz",
+        "Prismo"
+      ],
+      "volatile": [
+        "Pyro",
+        "Sulfo",
+        "Nitro",
+        "Ignis"
+      ],
+      "botanical": [
+        "Phyto",
+        "Sylva",
+        "Chloro",
+        "Flori"
+      ],
+      "fluid": [
+        "Hydro",
+        "Aqua",
+        "Thalasso",
+        "Fluvi"
+      ],
+      "cosmic": [
+        "Aether",
+        "Astra",
+        "Relativ",
+        "Flux"
+      ]
+    },
+    "suffixes": [
+      "Lattice",
+      "Amalgam",
+      "Geode",
+      "Matrix",
+      "Resonator",
+      "Alloy",
+      "Composite",
+      "Crystal"
+    ]
+  },
+  "blocks": [
+    {
+      "id": 0,
+      "key": "air",
+      "name": "Air",
+      "category": "terrain",
+      "solid": false,
+      "fluid": false,
+      "transparent": true,
+      "cross_plant": false,
+      "mass": 0,
+      "polarity": 0,
+      "ferrous": false,
+      "loose": false,
+      "anchored": false,
+      "synthesis_tag": null,
+      "reactivity": 0,
+      "in_creative": false,
+      "texture": {
+        "pattern": "solid",
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "variance": 0
+      }
+    },
+    {
+      "id": 1,
+      "key": "grass",
+      "name": "Fruitful Grass",
+      "category": "terrain",
+      "solid": true,
+      "fluid": false,
+      "transparent": false,
+      "cross_plant": false,
+      "mass": 1,
+      "polarity": 0,
+      "ferrous": false,
+      "loose": false,
+      "anchored": false,
+      "synthesis_tag": "botanical",
+      "reactivity": 1,
+      "in_creative": true,
+      "texture": {
+        "pattern": "grass_side",
+        "base": [
+          134,
+          96,
+          67
+        ],
+        "accent": [
+          78,
+          186,
+          56
+        ],
+        "variance": 16
+      }
+    },
+    {
+      "id": 2,
+      "key": "dirt",
+      "name": "Fruitful Loam",
+      "category": "terrain",
+      "solid": true,
+      "fluid": false,
+      "transparent": false,
+      "cross_plant": false,
+      "mass": 1,
+      "polarity": 0,
+      "ferrous": false,
+      "loose": false,
+      "anchored": false,
+      "synthesis_tag": "mineral",
+      "reactivity": 1,
+      "in_creative": true,
+      "texture": {
+        "pattern": "noise",
+        "base": [
+          126,
+          88,
+          60
+        ],
+        "variance": 16
+      }
+    },
+    {
+      "id": 3,
+      "key": "cobblestone",
+      "name": "Basalt Cobblestone",
+      "category": "terrain",
+      "solid": true,
+      "fluid": false,
+      "transparent": false,
+      "cross_plant": false,
+      "mass": 2,
+      "polarity": 0,
+      "ferrous": true,
+      "loose": false,
+      "anchored": false,
+      "synthesis_tag": "mineral",
+      "reactivity": 1,
+      "in_creative": true,
+      "texture": {
+        "pattern": "cobble",
+        "base": [
+          118,
+          122,
+          130
+        ],
+        "accent": [
+          72,
+          76,
+          84
+        ],
+        "variance": 22
+      }
+    },
+    {
+      "id": 4,
+      "key": "oak_planks",
+      "name": "Oak Planks",
+      "category": "terrain",
+      "solid": true,
+      "fluid": false,
+      "transparent": false,
+      "cross_plant": false,
+      "mass": 1,
+      "polarity": 0,
+      "ferrous": false,
+      "loose": false,
+      "anchored": false,
+      "synthesis_tag": "botanical",
+      "reactivity": 1,
+      "in_creative": true,
+      "texture": {
+        "pattern": "planks",
+        "base": [
+          168,
+          134,
+          82
+        ],
+        "accent": [
+          107,
+          82,
+          44
+        ],
+        "variance": 12
+      }
+    },
+    {
+      "id": 5,
+      "key": "bedrock",
+      "name": "Mantle Bedrock",
+      "category": "terrain",
+      "solid": true,
+      "fluid": false,
+      "transparent": false,
+      "cross_plant": false,
+      "mass": 10,
+      "polarity": 0,
+      "ferrous": false,
+      "loose": false,
+      "anchored": true,
+      "synthesis_tag": null,
+      "reactivity": 0,
+      "in_creative": true,
+      "texture": {
+        "pattern": "noise",
+        "base": [
+          44,
+          44,
+          50
+        ],
+        "variance": 28
+      }
+    },
+    {
+      "id": 6,
+      "key": "oak_log",
+      "name": "Oak Timber",
+      "category": "terrain",
+      "solid": true,
+      "fluid": false,
+      "transparent": false,
+      "cross_plant": false,
+      "mass": 2,
+      "polarity": 0,
+      "ferrous": false,
+      "loose": false,
+      "anchored": false,
+      "synthesis_tag": "botanical",
+      "reactivity": 1,
+      "in_creative": true,
+      "texture": {
+        "pattern": "log",
+        "base": [
+          102,
+          81,
+          50
+        ],
+        "accent": [
+          71,
+          54,
+          30
+        ],
+        "variance": 14
+      }
+    },
+    {
+      "id": 7,
+      "key": "leaves",
+      "name": "Canopy Leaves",
+      "category": "flora",
+      "solid": true,
+      "fluid": false,
+      "transparent": false,
+      "cross_plant": false,
+      "mass": 1,
+      "polarity": 0,
+      "ferrous": false,
+      "loose": false,
+      "anchored": false,
+      "synthesis_tag": "botanical",
+      "reactivity": 1,
+      "in_creative": true,
+      "texture": {
+        "pattern": "leaves",
+        "base": [
+          56,
+          142,
+          44
+        ],
+        "accent": [
+          37,
+          89,
+          26
+        ],
+        "variance": 22
+      }
+    },
+    {
+      "id": 8,
+      "key": "water",
+      "name": "Ocean Water",
+      "category": "terrain",
+      "solid": false,
+      "fluid": true,
+      "transparent": true,
+      "cross_plant": false,
+      "mass": 0,
+      "polarity": 0,
+      "ferrous": false,
+      "loose": true,
+      "anchored": false,
+      "synthesis_tag": "fluid",
+      "reactivity": 1,
+      "in_creative": true,
+      "texture": {
+        "pattern": "water",
+        "base": [
+          38,
+          114,
+          214
+        ],
+        "accent": [
+          165,
+          218,
+          255
+        ],
+        "variance": 16,
+        "opacity": 0.75
+      }
+    },
+    {
+      "id": 9,
+      "key": "sand",
+      "name": "Silica Sand",
+      "category": "terrain",
+      "solid": true,
+      "fluid": false,
+      "transparent": false,
+      "cross_plant": false,
+      "mass": 1,
+      "polarity": 0,
+      "ferrous": false,
+      "loose": true,
+      "anchored": false,
+      "synthesis_tag": "crystal",
+      "reactivity": 2,
+      "in_creative": true,
+      "texture": {
+        "pattern": "noise",
+        "base": [
+          219,
+          206,
+          144
+        ],
+        "variance": 14
+      }
+    },
+    {
+      "id": 10,
+      "key": "lodestone",
+      "name": "Lodestone [PULL]",
+      "category": "emitters",
+      "solid": true,
+      "fluid": false,
+      "transparent": false,
+      "cross_plant": false,
+      "mass": 4,
+      "polarity": 2,
+      "ferrous": true,
+      "loose": false,
+      "anchored": false,
+      "synthesis_tag": "cosmic",
+      "reactivity": 2,
+      "in_creative": true,
+      "texture": {
+        "pattern": "frame",
+        "base": [
+          86,
+          48,
+          118
+        ],
+        "accent": [
+          224,
+          118,
+          255
+        ],
+        "variance": 18
+      }
+    },
+    {
+      "id": 11,
+      "key": "repulsor",
+      "name": "Repulsor [PUSH]",
+      "category": "emitters",
+      "solid": true,
+      "fluid": false,
+      "transparent": false,
+      "cross_plant": false,
+      "mass": 4,
+      "polarity": -2,
+      "ferrous": false,
+      "loose": false,
+      "anchored": false,
+      "synthesis_tag": "cosmic",
+      "reactivity": 2,
+      "in_creative": true,
+      "texture": {
+        "pattern": "cross",
+        "base": [
+          36,
+          128,
+          134
+        ],
+        "accent": [
+          126,
+          249,
+          255
+        ],
+        "variance": 18
+      }
+    },
+    {
+      "id": 12,
+      "key": "coal_ore",
+      "name": "Coal Seam Ore",
+      "category": "ores",
+      "solid": true,
+      "fluid": false,
+      "transparent": false,
+      "cross_plant": false,
+      "mass": 2,
+      "polarity": 0,
+      "ferrous": false,
+      "loose": false,
+      "anchored": false,
+      "synthesis_tag": "volatile",
+      "reactivity": 2,
+      "in_creative": true,
+      "texture": {
+        "pattern": "ore",
+        "base": [
+          116,
+          120,
+          128
+        ],
+        "accent": [
+          28,
+          28,
+          32
+        ],
+        "variance": 20
+      }
+    },
+    {
+      "id": 13,
+      "key": "iron_ore",
+      "name": "Hematite Iron Ore",
+      "category": "ores",
+      "solid": true,
+      "fluid": false,
+      "transparent": false,
+      "cross_plant": false,
+      "mass": 3,
+      "polarity": 0,
+      "ferrous": true,
+      "loose": false,
+      "anchored": false,
+      "synthesis_tag": "metal",
+      "reactivity": 2,
+      "in_creative": true,
+      "texture": {
+        "pattern": "ore",
+        "base": [
+          116,
+          120,
+          128
+        ],
+        "accent": [
+          196,
+          118,
+          86
+        ],
+        "variance": 20
+      }
+    },
+    {
+      "id": 14,
+      "key": "copper_ore",
+      "name": "Malachite Copper Ore",
+      "category": "ores",
+      "solid": true,
+      "fluid": false,
+      "transparent": false,
+      "cross_plant": false,
+      "mass": 2,
+      "polarity": 0,
+      "ferrous": false,
+      "loose": false,
+      "anchored": false,
+      "synthesis_tag": "metal",
+      "reactivity": 2,
+      "in_creative": true,
+      "texture": {
+        "pattern": "ore",
+        "base": [
+          116,
+          120,
+          128
+        ],
+        "accent": [
+          76,
+          194,
+          152
+        ],
+        "variance": 20
+      }
+    },
+    {
+      "id": 15,
+      "key": "sulfur_ore",
+      "name": "Brimstone Sulfur Ore",
+      "category": "ores",
+      "solid": true,
+      "fluid": false,
+      "transparent": false,
+      "cross_plant": false,
+      "mass": 2,
+      "polarity": 0,
+      "ferrous": false,
+      "loose": false,
+      "anchored": false,
+      "synthesis_tag": "volatile",
+      "reactivity": 2,
+      "in_creative": true,
+      "texture": {
+        "pattern": "ore",
+        "base": [
+          110,
+          112,
+          118
+        ],
+        "accent": [
+          238,
+          214,
+          58
+        ],
+        "variance": 20
+      }
+    },
+    {
+      "id": 16,
+      "key": "quartz_ore",
+      "name": "Crystalline Quartz Ore",
+      "category": "ores",
+      "solid": true,
+      "fluid": false,
+      "transparent": false,
+      "cross_plant": false,
+      "mass": 2,
+      "polarity": 0,
+      "ferrous": false,
+      "loose": false,
+      "anchored": false,
+      "synthesis_tag": "crystal",
+      "reactivity": 2,
+      "in_creative": true,
+      "texture": {
+        "pattern": "ore",
+        "base": [
+          114,
+          118,
+          128
+        ],
+        "accent": [
+          242,
+          246,
+          255
+        ],
+        "variance": 18
+      }
+    },
+    {
+      "id": 17,
+      "key": "nitre_ore",
+      "name": "Saltpeter Nitre Mineral",
+      "category": "ores",
+      "solid": true,
+      "fluid": false,
+      "transparent": false,
+      "cross_plant": false,
+      "mass": 1,
+      "polarity": 0,
+      "ferrous": false,
+      "loose": true,
+      "anchored": false,
+      "synthesis_tag": "volatile",
+      "reactivity": 2,
+      "in_creative": true,
+      "texture": {
+        "pattern": "ore",
+        "base": [
+          188,
+          178,
+          134
+        ],
+        "accent": [
+          245,
+          240,
+          224
+        ],
+        "variance": 16
+      }
+    },
+    {
+      "id": 18,
+      "key": "wrought_iron",
+      "name": "Smelted Wrought Iron",
+      "category": "compounds",
+      "solid": true,
+      "fluid": false,
+      "transparent": false,
+      "cross_plant": false,
+      "mass": 4,
+      "polarity": 0,
+      "ferrous": true,
+      "loose": false,
+      "anchored": false,
+      "synthesis_tag": "metal",
+      "reactivity": 2,
+      "in_creative": true,
+      "texture": {
+        "pattern": "ingot_block",
+        "base": [
+          182,
+          188,
+          198
+        ],
+        "accent": [
+          114,
+          120,
+          130
+        ],
+        "variance": 12
+      }
+    },
+    {
+      "id": 19,
+      "key": "bronze_alloy",
+      "name": "Corinthian Bronze Block",
+      "category": "compounds",
+      "solid": true,
+      "fluid": false,
+      "transparent": false,
+      "cross_plant": false,
+      "mass": 4,
+      "polarity": 0,
+      "ferrous": false,
+      "loose": false,
+      "anchored": false,
+      "synthesis_tag": "metal",
+      "reactivity": 2,
+      "in_creative": true,
+      "texture": {
+        "pattern": "ingot_block",
+        "base": [
+          204,
+          146,
+          78
+        ],
+        "accent": [
+          132,
+          88,
+          42
+        ],
+        "variance": 14
+      }
+    },
+    {
+      "id": 20,
+      "key": "crystal_glass",
+      "name": "Vitrified Quartz Glass",
+      "category": "compounds",
+      "solid": true,
+      "fluid": false,
+      "transparent": true,
+      "cross_plant": false,
+      "mass": 1,
+      "polarity": 0,
+      "ferrous": false,
+      "loose": false,
+      "anchored": false,
+      "synthesis_tag": "crystal",
+      "reactivity": 2,
+      "in_creative": true,
+      "texture": {
+        "pattern": "glass",
+        "base": [
+          210,
+          242,
+          255
+        ],
+        "accent": [
+          255,
+          255,
+          255
+        ],
+        "variance": 8,
+        "opacity": 0.45
+      }
+    },
+    {
+      "id": 21,
+      "key": "ember_block",
+      "name": "Pyritic Ember Core",
+      "category": "compounds",
+      "solid": true,
+      "fluid": false,
+      "transparent": false,
+      "cross_plant": false,
+      "mass": 2,
+      "polarity": 0,
+      "ferrous": false,
+      "loose": false,
+      "anchored": false,
+      "synthesis_tag": "volatile",
+      "reactivity": 2,
+      "in_creative": true,
+      "texture": {
+        "pattern": "cross",
+        "base": [
+          186,
+          58,
+          24
+        ],
+        "accent": [
+          255,
+          208,
+          64
+        ],
+        "variance": 24
+      }
+    },
+    {
+      "id": 22,
+      "key": "obsidian_glass",
+      "name": "Hydro-Quenched Obsidian",
+      "category": "compounds",
+      "solid": true,
+      "fluid": false,
+      "transparent": false,
+      "cross_plant": false,
+      "mass": 6,
+      "polarity": 0,
+      "ferrous": false,
+      "loose": false,
+      "anchored": true,
+      "synthesis_tag": "crystal",
+      "reactivity": 1,
+      "in_creative": true,
+      "texture": {
+        "pattern": "frame",
+        "base": [
+          28,
+          20,
+          44
+        ],
+        "accent": [
+          94,
+          58,
+          148
+        ],
+        "variance": 16
+      }
+    },
+    {
+      "id": 23,
+      "key": "verdigris_copper",
+      "name": "Oxidized Verdigris Block",
+      "category": "compounds",
+      "solid": true,
+      "fluid": false,
+      "transparent": false,
+      "cross_plant": false,
+      "mass": 2,
+      "polarity": 0,
+      "ferrous": false,
+      "loose": false,
+      "anchored": false,
+      "synthesis_tag": "metal",
+      "reactivity": 2,
+      "in_creative": true,
+      "texture": {
+        "pattern": "ingot_block",
+        "base": [
+          78,
+          178,
+          156
+        ],
+        "accent": [
+          44,
+          114,
+          98
+        ],
+        "variance": 16
+      }
+    },
+    {
+      "id": 24,
+      "key": "aether_crystal",
+      "name": "Aether Resonance Crystal",
+      "category": "compounds",
+      "solid": true,
+      "fluid": false,
+      "transparent": false,
+      "cross_plant": false,
+      "mass": 1,
+      "polarity": -1,
+      "ferrous": false,
+      "loose": false,
+      "anchored": false,
+      "synthesis_tag": "cosmic",
+      "reactivity": 2,
+      "in_creative": true,
+      "texture": {
+        "pattern": "cross",
+        "base": [
+          126,
+          224,
+          248
+        ],
+        "accent": [
+          244,
+          255,
+          255
+        ],
+        "variance": 16
+      }
+    },
+    {
+      "id": 25,
+      "key": "ash_slag",
+      "name": "Mineral Slag Ash",
+      "category": "compounds",
+      "solid": true,
+      "fluid": false,
+      "transparent": false,
+      "cross_plant": false,
+      "mass": 1,
+      "polarity": 0,
+      "ferrous": false,
+      "loose": true,
+      "anchored": false,
+      "synthesis_tag": "mineral",
+      "reactivity": 1,
+      "in_creative": true,
+      "texture": {
+        "pattern": "noise",
+        "base": [
+          78,
+          76,
+          74
+        ],
+        "variance": 18
+      }
+    },
+    {
+      "id": 26,
+      "key": "salt_crystal",
+      "name": "Halite Salt Block",
+      "category": "compounds",
+      "solid": true,
+      "fluid": false,
+      "transparent": false,
+      "cross_plant": false,
+      "mass": 1,
+      "polarity": 0,
+      "ferrous": false,
+      "loose": false,
+      "anchored": false,
+      "synthesis_tag": "crystal",
+      "reactivity": 2,
+      "in_creative": true,
+      "texture": {
+        "pattern": "ingot_block",
+        "base": [
+          244,
+          238,
+          232
+        ],
+        "accent": [
+          206,
+          198,
+          192
+        ],
+        "variance": 10
+      }
+    },
+    {
+      "id": 27,
+      "key": "barren_dirt",
+      "name": "Barren Cracked Earth",
+      "category": "terrain",
+      "solid": true,
+      "fluid": false,
+      "transparent": false,
+      "cross_plant": false,
+      "mass": 2,
+      "polarity": 0,
+      "ferrous": false,
+      "loose": false,
+      "anchored": false,
+      "synthesis_tag": "mineral",
+      "reactivity": 1,
+      "in_creative": true,
+      "texture": {
+        "pattern": "cobble",
+        "base": [
+          156,
+          124,
+          92
+        ],
+        "accent": [
+          108,
+          82,
+          58
+        ],
+        "variance": 18
+      }
+    },
+    {
+      "id": 28,
+      "key": "arid_stone",
+      "name": "Sun-Bleached Badlands Stone",
+      "category": "terrain",
+      "solid": true,
+      "fluid": false,
+      "transparent": false,
+      "cross_plant": false,
+      "mass": 3,
+      "polarity": 0,
+      "ferrous": false,
+      "loose": false,
+      "anchored": false,
+      "synthesis_tag": "mineral",
+      "reactivity": 1,
+      "in_creative": true,
+      "texture": {
+        "pattern": "planks",
+        "base": [
+          188,
+          152,
+          114
+        ],
+        "accent": [
+          146,
+          112,
+          78
+        ],
+        "variance": 16
+      }
+    },
+    {
+      "id": 29,
+      "key": "tall_grass",
+      "name": "Meadow Tall Grass",
+      "category": "flora",
+      "solid": false,
+      "fluid": false,
+      "transparent": true,
+      "cross_plant": true,
+      "mass": 0,
+      "polarity": 0,
+      "ferrous": false,
+      "loose": false,
+      "anchored": false,
+      "synthesis_tag": "botanical",
+      "reactivity": 2,
+      "in_creative": true,
+      "texture": {
+        "pattern": "plant_grass",
+        "base": [
+          66,
+          168,
+          48
+        ],
+        "accent": [
+          118,
+          214,
+          76
+        ],
+        "variance": 18
+      }
+    },
+    {
+      "id": 30,
+      "key": "dandelion",
+      "name": "Golden Dandelion",
+      "category": "flora",
+      "solid": false,
+      "fluid": false,
+      "transparent": true,
+      "cross_plant": true,
+      "mass": 0,
+      "polarity": 0,
+      "ferrous": false,
+      "loose": false,
+      "anchored": false,
+      "synthesis_tag": "botanical",
+      "reactivity": 2,
+      "in_creative": true,
+      "texture": {
+        "pattern": "plant_flower",
+        "base": [
+          58,
+          154,
+          44
+        ],
+        "accent": [
+          255,
+          224,
+          48
+        ],
+        "variance": 12
+      }
+    },
+    {
+      "id": 31,
+      "key": "crimson_rose",
+      "name": "Crimson Meadow Rose",
+      "category": "flora",
+      "solid": false,
+      "fluid": false,
+      "transparent": true,
+      "cross_plant": true,
+      "mass": 0,
+      "polarity": 0,
+      "ferrous": false,
+      "loose": false,
+      "anchored": false,
+      "synthesis_tag": "botanical",
+      "reactivity": 2,
+      "in_creative": true,
+      "texture": {
+        "pattern": "plant_flower",
+        "base": [
+          52,
+          144,
+          40
+        ],
+        "accent": [
+          232,
+          42,
+          62
+        ],
+        "variance": 12
+      }
+    },
+    {
+      "id": 32,
+      "key": "azure_flower",
+      "name": "Azure Cornflower",
+      "category": "flora",
+      "solid": false,
+      "fluid": false,
+      "transparent": true,
+      "cross_plant": true,
+      "mass": 0,
+      "polarity": 0,
+      "ferrous": false,
+      "loose": false,
+      "anchored": false,
+      "synthesis_tag": "botanical",
+      "reactivity": 2,
+      "in_creative": true,
+      "texture": {
+        "pattern": "plant_flower",
+        "base": [
+          56,
+          152,
+          46
+        ],
+        "accent": [
+          72,
+          156,
+          255
+        ],
+        "variance": 12
+      }
+    },
+    {
+      "id": 33,
+      "key": "emerald_fern",
+      "name": "Woodland Emerald Fern",
+      "category": "flora",
+      "solid": false,
+      "fluid": false,
+      "transparent": true,
+      "cross_plant": true,
+      "mass": 0,
+      "polarity": 0,
+      "ferrous": false,
+      "loose": false,
+      "anchored": false,
+      "synthesis_tag": "botanical",
+      "reactivity": 2,
+      "in_creative": true,
+      "texture": {
+        "pattern": "plant_fern",
+        "base": [
+          44,
+          134,
+          38
+        ],
+        "accent": [
+          94,
+          196,
+          74
+        ],
+        "variance": 16
+      }
+    },
+    {
+      "id": 34,
+      "key": "berry_bush",
+      "name": "Wild Berry Shrub",
+      "category": "flora",
+      "solid": false,
+      "fluid": false,
+      "transparent": true,
+      "cross_plant": true,
+      "mass": 0,
+      "polarity": 0,
+      "ferrous": false,
+      "loose": false,
+      "anchored": false,
+      "synthesis_tag": "botanical",
+      "reactivity": 2,
+      "in_creative": true,
+      "texture": {
+        "pattern": "plant_berry",
+        "base": [
+          48,
+          128,
+          36
+        ],
+        "accent": [
+          216,
+          48,
+          96
+        ],
+        "variance": 16
+      }
+    },
+    {
+      "id": 35,
+      "key": "dead_shrub",
+      "name": "Barren Dry Scrub",
+      "category": "flora",
+      "solid": false,
+      "fluid": false,
+      "transparent": true,
+      "cross_plant": true,
+      "mass": 0,
+      "polarity": 0,
+      "ferrous": false,
+      "loose": false,
+      "anchored": false,
+      "synthesis_tag": "volatile",
+      "reactivity": 2,
+      "in_creative": true,
+      "texture": {
+        "pattern": "plant_shrub",
+        "base": [
+          138,
+          102,
+          64
+        ],
+        "accent": [
+          168,
+          128,
+          84
+        ],
+        "variance": 16
+      }
+    },
+    {
+      "id": 36,
+      "key": "astral_forge",
+      "name": "Astral Forge Anvil",
+      "category": "emitters",
+      "solid": true,
+      "fluid": false,
+      "transparent": false,
+      "cross_plant": false,
+      "mass": 5,
+      "polarity": 0,
+      "ferrous": true,
+      "loose": false,
+      "anchored": false,
+      "synthesis_tag": "cosmic",
+      "reactivity": 1,
+      "in_creative": true,
+      "texture": {
+        "pattern": "forge",
+        "base": [
+          58,
+          54,
+          76
+        ],
+        "accent": [
+          255,
+          196,
+          74
+        ],
+        "variance": 14
+      }
+    },
+    {
+      "id": 37,
+      "key": "farmland",
+      "name": "Tilled Loam",
+      "category": "terrain",
+      "solid": true,
+      "fluid": false,
+      "transparent": false,
+      "cross_plant": false,
+      "mass": 1,
+      "polarity": 0,
+      "ferrous": false,
+      "loose": false,
+      "anchored": false,
+      "synthesis_tag": "botanical",
+      "reactivity": 1,
+      "in_creative": true,
+      "texture": {
+        "pattern": "planks",
+        "base": [
+          96,
+          64,
+          38
+        ],
+        "accent": [
+          68,
+          44,
+          24
+        ],
+        "variance": 12
+      }
+    },
+    {
+      "id": 38,
+      "key": "wet_farmland",
+      "name": "Hydrated Farmland",
+      "category": "terrain",
+      "solid": true,
+      "fluid": false,
+      "transparent": false,
+      "cross_plant": false,
+      "mass": 1,
+      "polarity": 0,
+      "ferrous": false,
+      "loose": false,
+      "anchored": false,
+      "synthesis_tag": "botanical",
+      "reactivity": 1,
+      "in_creative": true,
+      "texture": {
+        "pattern": "planks",
+        "base": [
+          62,
+          40,
+          24
+        ],
+        "accent": [
+          44,
+          68,
+          92
+        ],
+        "variance": 10
+      }
+    },
+    {
+      "id": 39,
+      "key": "snow_layer",
+      "name": "Fresh Snowfall",
+      "category": "terrain",
+      "solid": false,
+      "fluid": false,
+      "transparent": false,
+      "cross_plant": false,
+      "thin_layer": true,
+      "mass": 0,
+      "polarity": 0,
+      "ferrous": false,
+      "loose": true,
+      "anchored": false,
+      "synthesis_tag": "fluid",
+      "reactivity": 1,
+      "in_creative": true,
+      "texture": {
+        "pattern": "noise",
+        "base": [
+          238,
+          244,
+          252
+        ],
+        "accent": [
+          210,
+          228,
+          248
+        ],
+        "variance": 8
+      }
+    },
+    {
+      "id": 40,
+      "key": "torch",
+      "name": "Amber Torch",
+      "category": "emitters",
+      "solid": false,
+      "fluid": false,
+      "transparent": true,
+      "cross_plant": true,
+      "luminous": true,
+      "light_level": 14,
+      "mass": 0,
+      "polarity": 0,
+      "ferrous": false,
+      "loose": false,
+      "anchored": false,
+      "synthesis_tag": "volatile",
+      "reactivity": 1,
+      "in_creative": true,
+      "texture": {
+        "pattern": "torch",
+        "base": [
+          120,
+          82,
+          44
+        ],
+        "accent": [
+          255,
+          208,
+          72
+        ],
+        "variance": 10
+      }
+    },
+    {
+      "id": 41,
+      "key": "lantern",
+      "name": "Sunstone Lantern",
+      "category": "emitters",
+      "solid": true,
+      "fluid": false,
+      "transparent": false,
+      "cross_plant": false,
+      "luminous": true,
+      "light_level": 15,
+      "mass": 2,
+      "polarity": 0,
+      "ferrous": true,
+      "loose": false,
+      "anchored": false,
+      "synthesis_tag": "cosmic",
+      "reactivity": 1,
+      "in_creative": true,
+      "texture": {
+        "pattern": "frame",
+        "base": [
+          48,
+          54,
+          64
+        ],
+        "accent": [
+          255,
+          232,
+          130
+        ],
+        "variance": 10
+      }
+    },
+    {
+      "id": 42,
+      "key": "workstation_bench",
+      "name": "Crafting Bench",
+      "category": "emitters",
+      "solid": true,
+      "fluid": false,
+      "transparent": false,
+      "cross_plant": false,
+      "workstation": "crafting_bench",
+      "mass": 2,
+      "polarity": 0,
+      "ferrous": false,
+      "loose": false,
+      "anchored": false,
+      "synthesis_tag": "botanical",
+      "reactivity": 0,
+      "in_creative": true,
+      "texture": {
+        "pattern": "workstation_bench",
+        "base": [
+          156,
+          112,
+          64
+        ],
+        "accent": [
+          228,
+          184,
+          112
+        ],
+        "variance": 12
+      }
+    },
+    {
+      "id": 43,
+      "key": "workstation_kiln",
+      "name": "Foundry Kiln",
+      "category": "emitters",
+      "solid": true,
+      "fluid": false,
+      "transparent": false,
+      "cross_plant": false,
+      "workstation": "smelting_kiln",
+      "luminous": true,
+      "light_level": 9,
+      "mass": 4,
+      "polarity": 0,
+      "ferrous": false,
+      "loose": false,
+      "anchored": false,
+      "synthesis_tag": "mineral",
+      "reactivity": 0,
+      "in_creative": true,
+      "texture": {
+        "pattern": "workstation_kiln",
+        "base": [
+          94,
+          96,
+          106
+        ],
+        "accent": [
+          255,
+          132,
+          44
+        ],
+        "variance": 14
+      }
+    },
+    {
+      "id": 44,
+      "key": "workstation_press",
+      "name": "Botanical Press",
+      "category": "emitters",
+      "solid": true,
+      "fluid": false,
+      "transparent": false,
+      "cross_plant": false,
+      "workstation": "botanical_press",
+      "mass": 2,
+      "polarity": 0,
+      "ferrous": false,
+      "loose": false,
+      "anchored": false,
+      "synthesis_tag": "botanical",
+      "reactivity": 0,
+      "in_creative": true,
+      "texture": {
+        "pattern": "workstation_press",
+        "base": [
+          78,
+          122,
+          62
+        ],
+        "accent": [
+          164,
+          230,
+          104
+        ],
+        "variance": 14
+      }
+    },
+    {
+      "id": 45,
+      "key": "workstation_inventor",
+      "name": "Inventor's Lab",
+      "category": "emitters",
+      "solid": true,
+      "fluid": false,
+      "transparent": false,
+      "cross_plant": false,
+      "workstation": "inventors_lab",
+      "luminous": true,
+      "light_level": 8,
+      "mass": 3,
+      "polarity": 0,
+      "ferrous": true,
+      "loose": false,
+      "anchored": false,
+      "synthesis_tag": "cosmic",
+      "reactivity": 0,
+      "in_creative": true,
+      "texture": {
+        "pattern": "workstation_inventor",
+        "base": [
+          44,
+          68,
+          104
+        ],
+        "accent": [
+          110,
+          242,
+          255
+        ],
+        "variance": 12
+      }
+    },
+    {
+      "id": 46,
+      "key": "polyblock",
+      "name": "Sculpted Polyblock",
+      "category": "compounds",
+      "solid": true,
+      "fluid": false,
+      "transparent": false,
+      "cross_plant": false,
+      "is_polyblock": true,
+      "mass": 2,
+      "polarity": 0,
+      "ferrous": false,
+      "loose": false,
+      "anchored": false,
+      "synthesis_tag": "mineral",
+      "reactivity": 0,
+      "in_creative": false,
+      "texture": {
+        "pattern": "runic",
+        "base": [
+          132,
+          138,
+          152
+        ],
+        "accent": [
+          224,
+          196,
+          120
+        ],
+        "variance": 14
+      }
+    },
+    {
+      "id": 47,
+      "key": "invention_core",
+      "name": "Invention Contraption",
+      "category": "emitters",
+      "solid": true,
+      "fluid": false,
+      "transparent": false,
+      "cross_plant": false,
+      "luminous": true,
+      "light_level": 11,
+      "mass": 3,
+      "polarity": 0,
+      "ferrous": true,
+      "loose": false,
+      "anchored": false,
+      "synthesis_tag": "cosmic",
+      "reactivity": 0,
+      "in_creative": false,
+      "texture": {
+        "pattern": "runic",
+        "base": [
+          48,
+          96,
+          132
+        ],
+        "accent": [
+          126,
+          255,
+          212
+        ],
+        "variance": 14
+      }
+    },
+    {
+      "id": 48,
+      "key": "crop_sunwheat",
+      "name": "Sunwheat Crop",
+      "category": "flora",
+      "solid": false,
+      "fluid": false,
+      "transparent": true,
+      "cross_plant": true,
+      "crop": "sunwheat",
+      "mass": 0,
+      "polarity": 0,
+      "ferrous": false,
+      "loose": false,
+      "anchored": false,
+      "synthesis_tag": "botanical",
+      "reactivity": 1,
+      "in_creative": false,
+      "texture": {
+        "pattern": "plant_grass",
+        "base": [
+          104,
+          168,
+          56
+        ],
+        "accent": [
+          246,
+          212,
+          78
+        ],
+        "variance": 14
+      }
+    },
+    {
+      "id": 49,
+      "key": "crop_berry_vine",
+      "name": "Crimson Berry Vine",
+      "category": "flora",
+      "solid": false,
+      "fluid": false,
+      "transparent": true,
+      "cross_plant": true,
+      "crop": "berry_vine",
+      "mass": 0,
+      "polarity": 0,
+      "ferrous": false,
+      "loose": false,
+      "anchored": false,
+      "synthesis_tag": "botanical",
+      "reactivity": 1,
+      "in_creative": false,
+      "texture": {
+        "pattern": "plant_berry",
+        "base": [
+          48,
+          138,
+          44
+        ],
+        "accent": [
+          236,
+          44,
+          78
+        ],
+        "variance": 14
+      }
+    },
+    {
+      "id": 50,
+      "key": "crop_azure_melon",
+      "name": "Azure Melon Vine",
+      "category": "flora",
+      "solid": false,
+      "fluid": false,
+      "transparent": true,
+      "cross_plant": true,
+      "crop": "azure_melon",
+      "mass": 0,
+      "polarity": 0,
+      "ferrous": false,
+      "loose": false,
+      "anchored": false,
+      "synthesis_tag": "botanical",
+      "reactivity": 1,
+      "in_creative": false,
+      "texture": {
+        "pattern": "plant_berry",
+        "base": [
+          54,
+          154,
+          72
+        ],
+        "accent": [
+          78,
+          198,
+          255
+        ],
+        "variance": 14
+      }
+    },
+    {
+      "id": 51,
+      "key": "crop_starfruit",
+      "name": "Starfruit Blossom",
+      "category": "flora",
+      "solid": false,
+      "fluid": false,
+      "transparent": true,
+      "cross_plant": true,
+      "luminous": true,
+      "light_level": 8,
+      "crop": "starfruit",
+      "mass": 0,
+      "polarity": 0,
+      "ferrous": false,
+      "loose": false,
+      "anchored": false,
+      "synthesis_tag": "cosmic",
+      "reactivity": 2,
+      "in_creative": false,
+      "texture": {
+        "pattern": "plant_flower",
+        "base": [
+          62,
+          168,
+          112
+        ],
+        "accent": [
+          255,
+          244,
+          122
+        ],
+        "variance": 12
+      }
+    },
+    {
+      "id": 52,
+      "key": "crop_ember_pepper",
+      "name": "Ember Pepper Bush",
+      "category": "flora",
+      "solid": false,
+      "fluid": false,
+      "transparent": true,
+      "cross_plant": true,
+      "luminous": true,
+      "light_level": 6,
+      "crop": "ember_pepper",
+      "mass": 0,
+      "polarity": 0,
+      "ferrous": false,
+      "loose": false,
+      "anchored": false,
+      "synthesis_tag": "volatile",
+      "reactivity": 2,
+      "in_creative": false,
+      "texture": {
+        "pattern": "plant_berry",
+        "base": [
+          82,
+          122,
+          44
+        ],
+        "accent": [
+          255,
+          104,
+          36
+        ],
+        "variance": 14
+      }
+    },
+{
+        "id":  53,
+        "key":  "crop_sunwheat_stage0",
+        "name":  "Sunwheat (Sprout)",
+        "category":  "flora",
+        "solid":  false,
+        "fluid":  false,
+        "transparent":  true,
+        "cross_plant":  true,
+        "luminous":  false,
+        "crop":  "sunwheat",
+        "crop_stage":  0,
+        "mass":  0,
+        "polarity":  0,
+        "ferrous":  false,
+        "loose":  false,
+        "anchored":  false,
+        "synthesis_tag":  "botanical",
+        "reactivity":  1,
+        "in_creative":  false,
+        "texture":  {
+                        "pattern":  "plant_grass",
+                        "base":  [
+                                     104,
+                                     168,
+                                     56
+                                 ],
+                        "accent":  [
+                                       246,
+                                       212,
+                                       78
+                                   ],
+                        "variance":  14
+                    }
+    },
+{
+        "id":  54,
+        "key":  "crop_sunwheat_stage1",
+        "name":  "Sunwheat (Growing)",
+        "category":  "flora",
+        "solid":  false,
+        "fluid":  false,
+        "transparent":  true,
+        "cross_plant":  true,
+        "luminous":  false,
+        "crop":  "sunwheat",
+        "crop_stage":  1,
+        "mass":  0,
+        "polarity":  0,
+        "ferrous":  false,
+        "loose":  false,
+        "anchored":  false,
+        "synthesis_tag":  "botanical",
+        "reactivity":  1,
+        "in_creative":  false,
+        "texture":  {
+                        "pattern":  "plant_fern",
+                        "base":  [
+                                     104,
+                                     168,
+                                     56
+                                 ],
+                        "accent":  [
+                                       246,
+                                       212,
+                                       78
+                                   ],
+                        "variance":  14
+                    }
+    },
+{
+        "id":  55,
+        "key":  "crop_sunwheat_stage2",
+        "name":  "Sunwheat (Budding)",
+        "category":  "flora",
+        "solid":  false,
+        "fluid":  false,
+        "transparent":  true,
+        "cross_plant":  true,
+        "luminous":  false,
+        "crop":  "sunwheat",
+        "crop_stage":  2,
+        "mass":  0,
+        "polarity":  0,
+        "ferrous":  false,
+        "loose":  false,
+        "anchored":  false,
+        "synthesis_tag":  "botanical",
+        "reactivity":  1,
+        "in_creative":  false,
+        "texture":  {
+                        "pattern":  "plant_grass",
+                        "base":  [
+                                     104,
+                                     168,
+                                     56
+                                 ],
+                        "accent":  [
+                                       246,
+                                       212,
+                                       78
+                                   ],
+                        "variance":  14
+                    }
+    },
+{
+        "id":  56,
+        "key":  "crop_berry_vine_stage0",
+        "name":  "Crimson Berry Vine (Sprout)",
+        "category":  "flora",
+        "solid":  false,
+        "fluid":  false,
+        "transparent":  true,
+        "cross_plant":  true,
+        "luminous":  false,
+        "crop":  "berry_vine",
+        "crop_stage":  0,
+        "mass":  0,
+        "polarity":  0,
+        "ferrous":  false,
+        "loose":  false,
+        "anchored":  false,
+        "synthesis_tag":  "botanical",
+        "reactivity":  1,
+        "in_creative":  false,
+        "texture":  {
+                        "pattern":  "plant_shrub",
+                        "base":  [
+                                     48,
+                                     138,
+                                     44
+                                 ],
+                        "accent":  [
+                                       236,
+                                       44,
+                                       78
+                                   ],
+                        "variance":  14
+                    }
+    },
+{
+        "id":  57,
+        "key":  "crop_berry_vine_stage1",
+        "name":  "Crimson Berry Vine (Growing)",
+        "category":  "flora",
+        "solid":  false,
+        "fluid":  false,
+        "transparent":  true,
+        "cross_plant":  true,
+        "luminous":  false,
+        "crop":  "berry_vine",
+        "crop_stage":  1,
+        "mass":  0,
+        "polarity":  0,
+        "ferrous":  false,
+        "loose":  false,
+        "anchored":  false,
+        "synthesis_tag":  "botanical",
+        "reactivity":  1,
+        "in_creative":  false,
+        "texture":  {
+                        "pattern":  "plant_fern",
+                        "base":  [
+                                     48,
+                                     138,
+                                     44
+                                 ],
+                        "accent":  [
+                                       236,
+                                       44,
+                                       78
+                                   ],
+                        "variance":  14
+                    }
+    },
+{
+        "id":  58,
+        "key":  "crop_berry_vine_stage2",
+        "name":  "Crimson Berry Vine (Budding)",
+        "category":  "flora",
+        "solid":  false,
+        "fluid":  false,
+        "transparent":  true,
+        "cross_plant":  true,
+        "luminous":  false,
+        "crop":  "berry_vine",
+        "crop_stage":  2,
+        "mass":  0,
+        "polarity":  0,
+        "ferrous":  false,
+        "loose":  false,
+        "anchored":  false,
+        "synthesis_tag":  "botanical",
+        "reactivity":  1,
+        "in_creative":  false,
+        "texture":  {
+                        "pattern":  "plant_berry",
+                        "base":  [
+                                     48,
+                                     138,
+                                     44
+                                 ],
+                        "accent":  [
+                                       236,
+                                       44,
+                                       78
+                                   ],
+                        "variance":  14
+                    }
+    },
+{
+        "id":  59,
+        "key":  "crop_azure_melon_stage0",
+        "name":  "Azure Melon Vine (Sprout)",
+        "category":  "flora",
+        "solid":  false,
+        "fluid":  false,
+        "transparent":  true,
+        "cross_plant":  true,
+        "luminous":  false,
+        "crop":  "azure_melon",
+        "crop_stage":  0,
+        "mass":  0,
+        "polarity":  0,
+        "ferrous":  false,
+        "loose":  false,
+        "anchored":  false,
+        "synthesis_tag":  "botanical",
+        "reactivity":  1,
+        "in_creative":  false,
+        "texture":  {
+                        "pattern":  "plant_shrub",
+                        "base":  [
+                                     54,
+                                     154,
+                                     72
+                                 ],
+                        "accent":  [
+                                       78,
+                                       198,
+                                       255
+                                   ],
+                        "variance":  14
+                    }
+    },
+{
+        "id":  60,
+        "key":  "crop_azure_melon_stage1",
+        "name":  "Azure Melon Vine (Growing)",
+        "category":  "flora",
+        "solid":  false,
+        "fluid":  false,
+        "transparent":  true,
+        "cross_plant":  true,
+        "luminous":  false,
+        "crop":  "azure_melon",
+        "crop_stage":  1,
+        "mass":  0,
+        "polarity":  0,
+        "ferrous":  false,
+        "loose":  false,
+        "anchored":  false,
+        "synthesis_tag":  "botanical",
+        "reactivity":  1,
+        "in_creative":  false,
+        "texture":  {
+                        "pattern":  "plant_fern",
+                        "base":  [
+                                     54,
+                                     154,
+                                     72
+                                 ],
+                        "accent":  [
+                                       78,
+                                       198,
+                                       255
+                                   ],
+                        "variance":  14
+                    }
+    },
+{
+        "id":  61,
+        "key":  "crop_azure_melon_stage2",
+        "name":  "Azure Melon Vine (Budding)",
+        "category":  "flora",
+        "solid":  false,
+        "fluid":  false,
+        "transparent":  true,
+        "cross_plant":  true,
+        "luminous":  false,
+        "crop":  "azure_melon",
+        "crop_stage":  2,
+        "mass":  0,
+        "polarity":  0,
+        "ferrous":  false,
+        "loose":  false,
+        "anchored":  false,
+        "synthesis_tag":  "botanical",
+        "reactivity":  1,
+        "in_creative":  false,
+        "texture":  {
+                        "pattern":  "plant_berry",
+                        "base":  [
+                                     54,
+                                     154,
+                                     72
+                                 ],
+                        "accent":  [
+                                       78,
+                                       198,
+                                       255
+                                   ],
+                        "variance":  14
+                    }
+    },
+{
+        "id":  62,
+        "key":  "crop_starfruit_stage0",
+        "name":  "Starfruit Blossom (Sprout)",
+        "category":  "flora",
+        "solid":  false,
+        "fluid":  false,
+        "transparent":  true,
+        "cross_plant":  true,
+        "luminous":  false,
+        "crop":  "starfruit",
+        "crop_stage":  0,
+        "mass":  0,
+        "polarity":  0,
+        "ferrous":  false,
+        "loose":  false,
+        "anchored":  false,
+        "synthesis_tag":  "botanical",
+        "reactivity":  1,
+        "in_creative":  false,
+        "texture":  {
+                        "pattern":  "plant_grass",
+                        "base":  [
+                                     62,
+                                     168,
+                                     112
+                                 ],
+                        "accent":  [
+                                       255,
+                                       244,
+                                       122
+                                   ],
+                        "variance":  14
+                    }
+    },
+{
+        "id":  63,
+        "key":  "crop_starfruit_stage1",
+        "name":  "Starfruit Blossom (Growing)",
+        "category":  "flora",
+        "solid":  false,
+        "fluid":  false,
+        "transparent":  true,
+        "cross_plant":  true,
+        "luminous":  false,
+        "crop":  "starfruit",
+        "crop_stage":  1,
+        "mass":  0,
+        "polarity":  0,
+        "ferrous":  false,
+        "loose":  false,
+        "anchored":  false,
+        "synthesis_tag":  "botanical",
+        "reactivity":  1,
+        "in_creative":  false,
+        "texture":  {
+                        "pattern":  "plant_fern",
+                        "base":  [
+                                     62,
+                                     168,
+                                     112
+                                 ],
+                        "accent":  [
+                                       255,
+                                       244,
+                                       122
+                                   ],
+                        "variance":  14
+                    }
+    },
+{
+        "id":  64,
+        "key":  "crop_starfruit_stage2",
+        "name":  "Starfruit Blossom (Budding)",
+        "category":  "flora",
+        "solid":  false,
+        "fluid":  false,
+        "transparent":  true,
+        "cross_plant":  true,
+        "light_level":  8,
+        "luminous":  true,
+        "crop":  "starfruit",
+        "crop_stage":  2,
+        "mass":  0,
+        "polarity":  0,
+        "ferrous":  false,
+        "loose":  false,
+        "anchored":  false,
+        "synthesis_tag":  "botanical",
+        "reactivity":  1,
+        "in_creative":  false,
+        "texture":  {
+                        "pattern":  "plant_flower",
+                        "base":  [
+                                     62,
+                                     168,
+                                     112
+                                 ],
+                        "accent":  [
+                                       255,
+                                       244,
+                                       122
+                                   ],
+                        "variance":  14
+                    }
+    },
+{
+        "id":  65,
+        "key":  "crop_ember_pepper_stage0",
+        "name":  "Ember Pepper Bush (Sprout)",
+        "category":  "flora",
+        "solid":  false,
+        "fluid":  false,
+        "transparent":  true,
+        "cross_plant":  true,
+        "luminous":  false,
+        "crop":  "ember_pepper",
+        "crop_stage":  0,
+        "mass":  0,
+        "polarity":  0,
+        "ferrous":  false,
+        "loose":  false,
+        "anchored":  false,
+        "synthesis_tag":  "botanical",
+        "reactivity":  1,
+        "in_creative":  false,
+        "texture":  {
+                        "pattern":  "plant_shrub",
+                        "base":  [
+                                     82,
+                                     122,
+                                     44
+                                 ],
+                        "accent":  [
+                                       255,
+                                       104,
+                                       36
+                                   ],
+                        "variance":  14
+                    }
+    },
+{
+        "id":  66,
+        "key":  "crop_ember_pepper_stage1",
+        "name":  "Ember Pepper Bush (Growing)",
+        "category":  "flora",
+        "solid":  false,
+        "fluid":  false,
+        "transparent":  true,
+        "cross_plant":  true,
+        "luminous":  false,
+        "crop":  "ember_pepper",
+        "crop_stage":  1,
+        "mass":  0,
+        "polarity":  0,
+        "ferrous":  false,
+        "loose":  false,
+        "anchored":  false,
+        "synthesis_tag":  "botanical",
+        "reactivity":  1,
+        "in_creative":  false,
+        "texture":  {
+                        "pattern":  "plant_fern",
+                        "base":  [
+                                     82,
+                                     122,
+                                     44
+                                 ],
+                        "accent":  [
+                                       255,
+                                       104,
+                                       36
+                                   ],
+                        "variance":  14
+                    }
+    },
+{
+        "id":  67,
+        "key":  "crop_ember_pepper_stage2",
+        "name":  "Ember Pepper Bush (Budding)",
+        "category":  "flora",
+        "solid":  false,
+        "fluid":  false,
+        "transparent":  true,
+        "cross_plant":  true,
+        "light_level":  6,
+        "luminous":  true,
+        "crop":  "ember_pepper",
+        "crop_stage":  2,
+        "mass":  0,
+        "polarity":  0,
+        "ferrous":  false,
+        "loose":  false,
+        "anchored":  false,
+        "synthesis_tag":  "botanical",
+        "reactivity":  1,
+        "in_creative":  false,
+        "texture":  {
+                        "pattern":  "plant_berry",
+                        "base":  [
+                                     82,
+                                     122,
+                                     44
+                                 ],
+                        "accent":  [
+                                       255,
+                                       104,
+                                       36
+                                   ],
+                        "variance":  14
+                    }
+    }
+  ],
+  "reactions": [
+    {
+      "id": "carbothermic_iron",
+      "name": "Carbothermic Iron Reduction",
+      "reactant_a": "iron_ore",
+      "reactant_b": "coal_ore",
+      "catalyst": null,
+      "product_a": "wrought_iron",
+      "product_b": "ash_slag",
+      "formula": "Iron Ore + Coal Seam -> Wrought Iron + Slag Ash"
+    },
+    {
+      "id": "bronze_alloying",
+      "name": "Corinthian Bronze Alloying",
+      "reactant_a": "copper_ore",
+      "reactant_b": "iron_ore",
+      "catalyst": "coal_ore",
+      "product_a": "bronze_alloy",
+      "product_b": "ash_slag",
+      "formula": "Copper Ore + Iron Ore (near Coal) -> Bronze Block + Slag Ash"
+    },
+    {
+      "id": "quartz_vitrification",
+      "name": "Quartz Vitrification",
+      "reactant_a": "quartz_ore",
+      "reactant_b": "coal_ore",
+      "catalyst": null,
+      "product_a": "crystal_glass",
+      "product_b": "air",
+      "formula": "Quartz Ore + Coal Seam -> Vitrified Quartz Glass"
+    },
+    {
+      "id": "silica_vitrification",
+      "name": "Silica Sand Glassmaking",
+      "reactant_a": "sand",
+      "reactant_b": "ember_block",
+      "catalyst": null,
+      "product_a": "crystal_glass",
+      "product_b": "ember_block",
+      "formula": "Silica Sand + Ember Core -> Vitrified Quartz Glass"
+    },
+    {
+      "id": "pyritic_ignition",
+      "name": "Pyritic Nitre Ignition",
+      "reactant_a": "sulfur_ore",
+      "reactant_b": "nitre_ore",
+      "catalyst": null,
+      "product_a": "ember_block",
+      "product_b": "ash_slag",
+      "formula": "Sulfur Ore + Saltpeter Nitre -> Pyritic Ember Core + Slag Ash"
+    },
+    {
+      "id": "hydro_quench",
+      "name": "Hydro-Thermal Quenching",
+      "reactant_a": "ember_block",
+      "reactant_b": "water",
+      "catalyst": null,
+      "product_a": "obsidian_glass",
+      "product_b": "air",
+      "formula": "Pyritic Ember Core + Water -> Hydro-Quenched Obsidian"
+    },
+    {
+      "id": "copper_oxidation",
+      "name": "Malachite Verdigris Oxidation",
+      "reactant_a": "copper_ore",
+      "reactant_b": "water",
+      "catalyst": null,
+      "product_a": "verdigris_copper",
+      "product_b": "water",
+      "formula": "Copper Ore + Water -> Oxidized Verdigris Block"
+    },
+    {
+      "id": "halite_crystallization",
+      "name": "Evaporitic Salt Crystallization",
+      "reactant_a": "nitre_ore",
+      "reactant_b": "water",
+      "catalyst": null,
+      "product_a": "salt_crystal",
+      "product_b": "air",
+      "formula": "Saltpeter Nitre + Water -> Halite Salt Block"
+    },
+    {
+      "id": "aether_synthesis",
+      "name": "Aether Crystal Resonance",
+      "reactant_a": "quartz_ore",
+      "reactant_b": "sulfur_ore",
+      "catalyst": "repulsor",
+      "product_a": "aether_crystal",
+      "product_b": "ash_slag",
+      "formula": "Quartz + Sulfur (near Repulsor) -> Aether Resonance Crystal"
+    },
+    {
+      "id": "lodestone_induction",
+      "name": "Magnetic Lodestone Induction",
+      "reactant_a": "wrought_iron",
+      "reactant_b": "quartz_ore",
+      "catalyst": "lodestone",
+      "product_a": "lodestone",
+      "product_b": "air",
+      "formula": "Wrought Iron + Quartz (near Lodestone) -> New Lodestone"
+    },
+    {
+      "id": "barren_reclamation",
+      "name": "Botanical Soil Reclamation",
+      "reactant_a": "barren_dirt",
+      "reactant_b": "water",
+      "catalyst": null,
+      "product_a": "grass",
+      "product_b": "tall_grass",
+      "formula": "Barren Cracked Earth + Water -> Fruitful Grass + Meadow Grass"
+    }
+  ]
+}

@@ -1,0 +1,511 @@
+{
+  "version": "dev-20261203c",
+  "items": [
+    {
+      "id": "tool_chisel",
+      "name": "Astral Chisel",
+      "kind": "tool",
+      "tool_type": "chisel",
+      "stack": 1,
+      "icon": "chisel",
+      "color": [126, 240, 255],
+      "accent": [210, 170, 96],
+      "desc": "Carve [LMB], assemble [RMB], or cycle mode [B] on any block to sculpt 4x4x4 Polyblocks."
+    },
+    {
+      "id": "tool_hoe",
+      "name": "Bronze Garden Hoe",
+      "kind": "tool",
+      "tool_type": "hoe",
+      "stack": 1,
+      "icon": "hoe",
+      "color": [214, 152, 78],
+      "accent": [132, 92, 52],
+      "desc": "Till Grass or Loam [RMB] into fertile Farmland ready for planting crop seeds."
+    },
+    {
+      "id": "tool_pickaxe",
+      "name": "Wrought Iron Pickaxe",
+      "kind": "tool",
+      "tool_type": "pickaxe",
+      "stack": 1,
+      "icon": "pickaxe",
+      "color": [196, 206, 222],
+      "accent": [132, 92, 52],
+      "desc": "Rapidly mines stone, ores, and mineral compounds."
+    },
+    {
+      "id": "tool_watering_can",
+      "name": "Copper Watering Can",
+      "kind": "tool",
+      "tool_type": "watering_can",
+      "stack": 1,
+      "icon": "can",
+      "color": [76, 194, 152],
+      "accent": [96, 178, 255],
+      "desc": "Hydrates nearby farmland and accelerates crop growth [RMB]."
+    },
+    {
+      "id": "seed_sunwheat",
+      "name": "Sunwheat Seeds",
+      "kind": "seed",
+      "crop_key": "sunwheat",
+      "stack": 64,
+      "icon": "seed",
+      "color": [238, 208, 88],
+      "accent": [128, 186, 62],
+      "desc": "Plant on Tilled Farmland to grow golden Sunwheat."
+    },
+    {
+      "id": "seed_berry",
+      "name": "Crimson Berry Pips",
+      "kind": "seed",
+      "crop_key": "berry_vine",
+      "stack": 64,
+      "icon": "seed",
+      "color": [226, 56, 86],
+      "accent": [64, 162, 54],
+      "desc": "Plant on Farmland or Grass; regrows after harvest!"
+    },
+    {
+      "id": "seed_melon",
+      "name": "Azure Melon Seeds",
+      "kind": "seed",
+      "crop_key": "azure_melon",
+      "stack": 64,
+      "icon": "seed",
+      "color": [78, 196, 255],
+      "accent": [62, 168, 86],
+      "desc": "Thrives during rain; yields refreshing Azure Melons."
+    },
+    {
+      "id": "seed_starfruit",
+      "name": "Starfruit Spores",
+      "kind": "seed",
+      "crop_key": "starfruit",
+      "stack": 64,
+      "icon": "seed",
+      "color": [255, 244, 128],
+      "accent": [108, 236, 186],
+      "desc": "Luminous cosmic crop that glows softly and blooms fastest under clear skies or aurora."
+    },
+    {
+      "id": "seed_ember_pepper",
+      "name": "Ember Pepper Seeds",
+      "kind": "seed",
+      "crop_key": "ember_pepper",
+      "stack": 64,
+      "icon": "seed",
+      "color": [255, 112, 42],
+      "accent": [156, 78, 34],
+      "desc": "Spicy desert-hardy crop that grows even on barren soil and emits warm light."
+    },
+    {
+      "id": "fruit_sunwheat",
+      "name": "Golden Sunwheat Sheaf",
+      "kind": "fruit",
+      "hunger": 3,
+      "stack": 64,
+      "icon": "fruit",
+      "color": [248, 212, 74],
+      "accent": [196, 148, 42],
+      "desc": "Harvested golden grain. Eat [RMB] for a burst of speed or press into Bread & Elixirs."
+    },
+    {
+      "id": "fruit_berry",
+      "name": "Sweet Crimson Berries",
+      "kind": "fruit",
+      "hunger": 4,
+      "stack": 64,
+      "icon": "fruit",
+      "color": [238, 44, 78],
+      "accent": [255, 164, 178],
+      "desc": "Juicy berries harvested from Crimson Berry Vines. Eat [RMB] for vigor."
+    },
+    {
+      "id": "fruit_melon",
+      "name": "Chilled Azure Melon",
+      "kind": "fruit",
+      "hunger": 5,
+      "stack": 64,
+      "icon": "fruit",
+      "color": [64, 186, 255],
+      "accent": [198, 244, 255],
+      "desc": "Crisp azure melon slice. Eat [RMB] to swim faster and cool off."
+    },
+    {
+      "id": "fruit_starfruit",
+      "name": "Luminous Starfruit",
+      "kind": "fruit",
+      "hunger": 6,
+      "light_level": 10,
+      "stack": 64,
+      "icon": "fruit",
+      "color": [255, 244, 110],
+      "accent": [255, 255, 224],
+      "desc": "Radiant fruit! Eat [RMB] for cosmic jump boost or forge into luminous inventions."
+    },
+    {
+      "id": "fruit_ember_pepper",
+      "name": "Fiery Ember Pepper",
+      "kind": "fruit",
+      "hunger": 4,
+      "light_level": 8,
+      "stack": 64,
+      "icon": "fruit",
+      "color": [255, 92, 32],
+      "accent": [255, 212, 74],
+      "desc": "Fiery pepper! Eat [RMB] for warmth & sprint boost, or craft thermal fuel."
+    },
+    {
+      "id": "comp_iron_gear",
+      "name": "Precision Iron Gear",
+      "kind": "component",
+      "stack": 64,
+      "icon": "gear",
+      "color": [186, 194, 208],
+      "accent": [108, 116, 132],
+      "desc": "Clockwork mechanical gear used to build contraptions & workstations."
+    },
+    {
+      "id": "comp_copper_coil",
+      "name": "Inductive Copper Coil",
+      "kind": "component",
+      "stack": 64,
+      "icon": "coil",
+      "color": [216, 128, 72],
+      "accent": [78, 206, 178],
+      "desc": "Conductive coil for electromagnetic & weather inventions."
+    },
+    {
+      "id": "comp_aether_lens",
+      "name": "Aether Focusing Lens",
+      "kind": "component",
+      "stack": 64,
+      "icon": "lens",
+      "color": [132, 240, 255],
+      "accent": [244, 255, 255],
+      "desc": "Refracts causal & solar energy in beacons, harvesters, and warp pads."
+    },
+    {
+      "id": "elixir_sunshine",
+      "name": "Clear-Sky Elixir",
+      "kind": "consumable",
+      "weather_effect": "clear",
+      "stack": 16,
+      "icon": "elixir",
+      "color": [255, 226, 94],
+      "accent": [126, 210, 255],
+      "desc": "Drink [RMB] to clear away storms and summon crisp sunny Clear weather."
+    },
+    {
+      "id": "elixir_rain",
+      "name": "Raincaller Tonic",
+      "kind": "consumable",
+      "weather_effect": "rain",
+      "stack": 16,
+      "icon": "elixir",
+      "color": [74, 148, 240],
+      "accent": [196, 232, 255],
+      "desc": "Drink [RMB] to summon gentle nourishing rain across the region."
+    },
+    {
+      "id": "elixir_aurora",
+      "name": "Aurora Starlight Draught",
+      "kind": "consumable",
+      "weather_effect": "aurora",
+      "stack": 16,
+      "icon": "elixir",
+      "color": [88, 248, 196],
+      "accent": [196, 118, 255],
+      "desc": "Drink [RMB] to ignite an Aurora & Starfall sky event."
+    }
+  ],
+  "crops": {
+    "sunwheat": {
+      "name": "Sunwheat",
+      "block_key": "crop_sunwheat",
+      "seed_item": "seed_sunwheat",
+      "fruit_item": "fruit_sunwheat",
+      "fruit_min": 2,
+      "fruit_max": 3,
+      "seed_bonus": 2,
+      "regrows": false,
+      "grow_seconds": 14,
+      "preferred_weather": "clear",
+      "base_color": [104, 168, 56],
+      "fruit_color": [248, 212, 74]
+    },
+    "berry_vine": {
+      "name": "Crimson Berry Vine",
+      "block_key": "crop_berry_vine",
+      "seed_item": "seed_berry",
+      "fruit_item": "fruit_berry",
+      "fruit_min": 2,
+      "fruit_max": 4,
+      "seed_bonus": 1,
+      "regrows": true,
+      "grow_seconds": 16,
+      "preferred_weather": "rain",
+      "base_color": [48, 138, 44],
+      "fruit_color": [238, 44, 78]
+    },
+    "azure_melon": {
+      "name": "Azure Melon",
+      "block_key": "crop_azure_melon",
+      "seed_item": "seed_melon",
+      "fruit_item": "fruit_melon",
+      "fruit_min": 1,
+      "fruit_max": 3,
+      "seed_bonus": 2,
+      "regrows": false,
+      "grow_seconds": 18,
+      "preferred_weather": "rain",
+      "base_color": [54, 154, 72],
+      "fruit_color": [78, 198, 255]
+    },
+    "starfruit": {
+      "name": "Starfruit Blossom",
+      "block_key": "crop_starfruit",
+      "seed_item": "seed_starfruit",
+      "fruit_item": "fruit_starfruit",
+      "fruit_min": 1,
+      "fruit_max": 2,
+      "seed_bonus": 1,
+      "regrows": true,
+      "grow_seconds": 22,
+      "preferred_weather": "aurora",
+      "base_color": [62, 168, 112],
+      "fruit_color": [255, 244, 122]
+    },
+    "ember_pepper": {
+      "name": "Ember Pepper",
+      "block_key": "crop_ember_pepper",
+      "seed_item": "seed_ember_pepper",
+      "fruit_item": "fruit_ember_pepper",
+      "fruit_min": 2,
+      "fruit_max": 3,
+      "seed_bonus": 2,
+      "regrows": true,
+      "grow_seconds": 17,
+      "preferred_weather": "clear",
+      "base_color": [82, 122, 44],
+      "fruit_color": [255, 104, 36]
+    }
+  },
+  "workstations": [
+    {
+      "id": "crafting_bench",
+      "name": "Artisan Crafting Bench",
+      "block_key": "workstation_bench",
+      "subtitle": "Craft tools, workstations, lights, mechanical parts, and seeds",
+      "recipes": [
+        {
+          "id": "craft_torch",
+          "name": "Amber Torches",
+          "inputs": [{ "kind": "block", "id": "oak_planks", "count": 1 }, { "kind": "block", "id": "coal_ore", "count": 1 }],
+          "output": { "kind": "block", "id": "torch", "count": 4 },
+          "desc": "Bright warm torches that illuminate caves and night terrain (Light 14)."
+        },
+        {
+          "id": "craft_lantern",
+          "name": "Sunstone Lantern",
+          "inputs": [{ "kind": "block", "id": "wrought_iron", "count": 1 }, { "kind": "block", "id": "torch", "count": 1 }, { "kind": "block", "id": "crystal_glass", "count": 1 }],
+          "output": { "kind": "block", "id": "lantern", "count": 2 },
+          "desc": "Max-brightness Sunstone Lantern (Light 15)."
+        },
+        {
+          "id": "craft_chisel",
+          "name": "Astral Chisel",
+          "inputs": [{ "kind": "block", "id": "wrought_iron", "count": 1 }, { "kind": "block", "id": "quartz_ore", "count": 1 }],
+          "output": { "kind": "item", "id": "tool_chisel", "count": 1 },
+          "desc": "Carve & assemble 4x4x4 Polyblocks directly in the world!"
+        },
+        {
+          "id": "craft_hoe",
+          "name": "Bronze Garden Hoe",
+          "inputs": [{ "kind": "block", "id": "oak_planks", "count": 2 }, { "kind": "block", "id": "bronze_alloy", "count": 1 }],
+          "output": { "kind": "item", "id": "tool_hoe", "count": 1 },
+          "desc": "Till soil into farmland for growing crops."
+        },
+        {
+          "id": "craft_pickaxe",
+          "name": "Wrought Iron Pickaxe",
+          "inputs": [{ "kind": "block", "id": "oak_planks", "count": 2 }, { "kind": "block", "id": "wrought_iron", "count": 2 }],
+          "output": { "kind": "item", "id": "tool_pickaxe", "count": 1 },
+          "desc": "Fast mining pickaxe for rock and ores."
+        },
+        {
+          "id": "craft_can",
+          "name": "Copper Watering Can",
+          "inputs": [{ "kind": "block", "id": "copper_ore", "count": 2 }, { "kind": "block", "id": "water", "count": 1 }],
+          "output": { "kind": "item", "id": "tool_watering_can", "count": 1 },
+          "desc": "Hydrates farmland and speeds crop ripening."
+        },
+        {
+          "id": "craft_planks",
+          "name": "Oak Planks",
+          "inputs": [{ "kind": "block", "id": "oak_log", "count": 1 }],
+          "output": { "kind": "block", "id": "oak_planks", "count": 4 },
+          "desc": "Mill timber into building planks."
+        },
+        {
+          "id": "craft_kiln",
+          "name": "Foundry Smelting Kiln",
+          "inputs": [{ "kind": "block", "id": "cobblestone", "count": 4 }, { "kind": "block", "id": "coal_ore", "count": 1 }],
+          "output": { "kind": "block", "id": "workstation_kiln", "count": 1 },
+          "desc": "Smelt ores, glass, and alloys."
+        },
+        {
+          "id": "craft_press",
+          "name": "Botanical Elixir Press",
+          "inputs": [{ "kind": "block", "id": "oak_planks", "count": 3 }, { "kind": "block", "id": "berry_bush", "count": 1 }],
+          "output": { "kind": "block", "id": "workstation_press", "count": 1 },
+          "desc": "Press crops & flora into seeds and weather elixirs."
+        },
+        {
+          "id": "craft_inventor",
+          "name": "Inventor's Contraption Lab",
+          "inputs": [{ "kind": "block", "id": "astral_forge", "count": 1 }, { "kind": "block", "id": "copper_ore", "count": 2 }, { "kind": "block", "id": "quartz_ore", "count": 1 }],
+          "output": { "kind": "block", "id": "workstation_inventor", "count": 1 },
+          "desc": "Build endless functional world inventions!"
+        },
+        {
+          "id": "craft_gear",
+          "name": "Precision Iron Gear",
+          "inputs": [{ "kind": "block", "id": "wrought_iron", "count": 2 }],
+          "output": { "kind": "item", "id": "comp_iron_gear", "count": 2 },
+          "desc": "Clockwork gear for inventions."
+        },
+        {
+          "id": "craft_coil",
+          "name": "Inductive Copper Coil",
+          "inputs": [{ "kind": "block", "id": "copper_ore", "count": 2 }, { "kind": "block", "id": "quartz_ore", "count": 1 }],
+          "output": { "kind": "item", "id": "comp_copper_coil", "count": 2 },
+          "desc": "Electromagnetic coil for inventions."
+        }
+      ]
+    },
+    {
+      "id": "smelting_kiln",
+      "name": "Foundry Smelting Kiln",
+      "block_key": "workstation_kiln",
+      "subtitle": "Smelt raw ores, sand, and volatiles into refined metals, glass, and cores",
+      "recipes": [
+        {
+          "id": "smelt_iron",
+          "name": "Smelt Wrought Iron",
+          "inputs": [{ "kind": "block", "id": "iron_ore", "count": 2 }, { "kind": "block", "id": "coal_ore", "count": 1 }],
+          "output": { "kind": "block", "id": "wrought_iron", "count": 2 },
+          "desc": "Refine Hematite Iron Ore using Coal."
+        },
+        {
+          "id": "smelt_bronze",
+          "name": "Cast Corinthian Bronze",
+          "inputs": [{ "kind": "block", "id": "copper_ore", "count": 2 }, { "kind": "block", "id": "iron_ore", "count": 1 }, { "kind": "block", "id": "coal_ore", "count": 1 }],
+          "output": { "kind": "block", "id": "bronze_alloy", "count": 2 },
+          "desc": "Alloy copper and iron into tough bronze."
+        },
+        {
+          "id": "smelt_glass",
+          "name": "Vitrify Quartz Glass",
+          "inputs": [{ "kind": "block", "id": "sand", "count": 2 }, { "kind": "block", "id": "coal_ore", "count": 1 }],
+          "output": { "kind": "block", "id": "crystal_glass", "count": 3 },
+          "desc": "Melt Silica Sand into clear glass."
+        },
+        {
+          "id": "smelt_ember",
+          "name": "Ignite Pyritic Ember Core",
+          "inputs": [{ "kind": "block", "id": "sulfur_ore", "count": 1 }, { "kind": "block", "id": "nitre_ore", "count": 1 }],
+          "output": { "kind": "block", "id": "ember_block", "count": 2 },
+          "desc": "Fuse Brimstone and Nitre into glowing Ember Cores."
+        },
+        {
+          "id": "smelt_lens",
+          "name": "Polish Aether Focusing Lens",
+          "inputs": [{ "kind": "block", "id": "aether_crystal", "count": 1 }, { "kind": "block", "id": "crystal_glass", "count": 1 }],
+          "output": { "kind": "item", "id": "comp_aether_lens", "count": 2 },
+          "desc": "High-precision optical crystal for beacons & warp pads."
+        },
+        {
+          "id": "smelt_forge",
+          "name": "Forge Astral Forge Anvil",
+          "inputs": [{ "kind": "block", "id": "wrought_iron", "count": 3 }, { "kind": "block", "id": "ember_block", "count": 1 }],
+          "output": { "kind": "block", "id": "astral_forge", "count": 1 },
+          "desc": "Build an Astral Forge workstation."
+        }
+      ]
+    },
+    {
+      "id": "botanical_press",
+      "name": "Botanical Elixir Press",
+      "block_key": "workstation_press",
+      "subtitle": "Extract crop seeds, cross-breed rare spores, and brew weather-altering elixirs",
+      "recipes": [
+        {
+          "id": "press_wheat_seeds",
+          "name": "Extract Sunwheat Seeds",
+          "inputs": [{ "kind": "block", "id": "tall_grass", "count": 2 }, { "kind": "block", "id": "dandelion", "count": 1 }],
+          "output": { "kind": "item", "id": "seed_sunwheat", "count": 4 },
+          "desc": "Cross-pollinate meadow grass and dandelion into Sunwheat Seeds."
+        },
+        {
+          "id": "press_berry_seeds",
+          "name": "Extract Berry Pips",
+          "inputs": [{ "kind": "block", "id": "berry_bush", "count": 1 }],
+          "output": { "kind": "item", "id": "seed_berry", "count": 3 },
+          "desc": "Harvest plantable Crimson Berry Pips from wild shrubs."
+        },
+        {
+          "id": "press_melon_seeds",
+          "name": "Breed Azure Melon Seeds",
+          "inputs": [{ "kind": "block", "id": "azure_flower", "count": 1 }, { "kind": "block", "id": "water", "count": 1 }],
+          "output": { "kind": "item", "id": "seed_melon", "count": 3 },
+          "desc": "Infuse Azure Cornflower with water to breed Azure Melons."
+        },
+        {
+          "id": "press_starfruit_seeds",
+          "name": "Cultivate Starfruit Spores",
+          "inputs": [{ "kind": "block", "id": "aether_crystal", "count": 1 }, { "kind": "block", "id": "emerald_fern", "count": 1 }],
+          "output": { "kind": "item", "id": "seed_starfruit", "count": 2 },
+          "desc": "Luminous cosmic seeds!"
+        },
+        {
+          "id": "press_pepper_seeds",
+          "name": "Cultivate Ember Pepper Seeds",
+          "inputs": [{ "kind": "block", "id": "dead_shrub", "count": 1 }, { "kind": "block", "id": "sulfur_ore", "count": 1 }],
+          "output": { "kind": "item", "id": "seed_ember_pepper", "count": 3 },
+          "desc": "Fiery arid-adapted crop seeds."
+        },
+        {
+          "id": "brew_sunshine",
+          "name": "Brew Clear-Sky Elixir",
+          "inputs": [{ "kind": "item", "id": "fruit_sunwheat", "count": 2 }, { "kind": "block", "id": "quartz_ore", "count": 1 }],
+          "output": { "kind": "item", "id": "elixir_sunshine", "count": 2 },
+          "desc": "Clears storms and summons bright Clear weather."
+        },
+        {
+          "id": "brew_rain",
+          "name": "Brew Raincaller Tonic",
+          "inputs": [{ "kind": "item", "id": "fruit_melon", "count": 1 }, { "kind": "block", "id": "water", "count": 1 }],
+          "output": { "kind": "item", "id": "elixir_rain", "count": 2 },
+          "desc": "Summons nourishing rain."
+        },
+        {
+          "id": "brew_aurora",
+          "name": "Brew Aurora Starlight Draught",
+          "inputs": [{ "kind": "item", "id": "fruit_starfruit", "count": 1 }, { "kind": "block", "id": "aether_crystal", "count": 1 }],
+          "output": { "kind": "item", "id": "elixir_aurora", "count": 1 },
+          "desc": "Summons Aurora & Starfall weather."
+        }
+      ]
+    },
+    {
+      "id": "inventors_lab",
+      "name": "Inventor's Contraption Lab",
+      "block_key": "workstation_inventor",
+      "subtitle": "Compose endless custom functional inventions (Triggers + Mechanisms + Parameters)",
+      "recipes": []
+    }
+  ]
+}
